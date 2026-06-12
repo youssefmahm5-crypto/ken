@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ken's Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0b0c10;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4.5rem;
+            margin-bottom: 5px;
+            letter-spacing: 4px;
+            color: #ffffff;
+            text-shadow: 0 0 5px #2a5eb2, 0 0 10px #2a5eb2, 0 0 20px #1a3d82, 0 0 40px #0c1f4a;
+            animation: pulse 2s infinite alternate;
+        }
+        @keyframes pulse {
+            from { text-shadow: 0 0 5px #2a5eb2, 0 0 10px #2a5eb2, 0 0 20px #1a3d82; }
+            to { text-shadow: 0 0 10px #2a5eb2, 0 0 20px #2a5eb2, 0 0 40px #1a3d82, 0 0 60px #0c1f4a; }
+        }
+        .subtitle { color: #888888; margin-bottom: 30px; font-size: 1.1rem; }
+        .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 15px; }
+        .btn {
+            background-color: #141416;
+            text-decoration: none;
+            padding: 12px;
+            text-align: center;
+            border-radius: 4px;
+            border: 1px solid #222226;
+            font-weight: bold;
+            color: #3a6baf;
+            transition: 0.3s ease;
+            display: block;
+        }
+        .btn:hover {
+            border-color: #ff0000;
+            color: #ff0000 !important;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+            background-color: #141416;
+        }
+        .section-title { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; margin-top: 40px; margin-bottom: 15px; color: #aaaaaa; font-weight: bold; }
+        .game-card { background-color: #0f1115; border: 1px solid #1c1f26; border-radius: 8px; padding: 10px; margin-top: 15px; }
+        .game-card-header { padding: 10px 10px 20px 10px; border-bottom: 1px solid #1c1f26; font-size: 0.9rem; font-weight: bold; letter-spacing: 1px; color: #5f6675; }
+        .game-item { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 18px 20px; position: relative; border-radius: 6px; transition: background-color 0.2s ease; }
+        .game-item:nth-child(even) { background-color: #13161c; }
+        .game-item:hover { background-color: rgba(42, 94, 178, 0.15) !important; outline: 1px solid rgba(42, 94, 178, 0.3); }
+        .game-name { color: #e2e8f0; font-weight: bold; font-size: 1.05rem; text-align: center; grid-column: 1 / span 2; width: 100%; pointer-events: none; }
+        .game-stats { grid-column: 2; display: flex; align-items: center; gap: 15px; position: absolute; right: 20px; }
+        .rating { color: #626978; font-size: 0.95rem; font-weight: bold; }
+        .status-tag { background-color: rgba(16, 42, 31, 0.6); color: #2bb36c; border: 1px solid #14402a; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ken</h1>
+        <div class="subtitle">Welcome to my space. Gamer & Creator.</div>
+
+        <div class="section-title">Find Me Online</div>
+        <div class="links-grid">
+            <a href="https://discord.gg/BvXg9xxY" target="_blank" class="btn">Discord</a>
+            <a href="https://www.twitch.tv/kenkon13" target="_blank" class="btn">Twitch</a>
+            <a href="https://youtube.com/" target="_blank" class="btn">YouTube</a>
+        </div>
+
+        <div class="links-grid">
+            <a href="https://www.tiktok.com/@kenkon14?lang=en" target="_blank" class="btn">TikTok</a>
+            <a href="https://steamcommunity.com/" target="_blank" class="btn">My Steam Profile</a>
+            <a href="#" class="btn">My PC Specs</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-card-header">GAMES I'M PLAYING</div>
+            <div class="game-item">
+                <span class="game-name">Elden Ring</span>
+                <div class="game-stats">
+                    <span class="rating">10/10</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+            <div class="game-item">
+                <span class="game-name">Bloodborne</span>
+                <div class="game-stats">
+                    <span class="rating">10/10</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+            <div class="game-item">
+                <span class="game-name">Dark Souls</span>
+                <div class="game-stats">
+                    <span class="rating">9/10</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+            <div class="game-item">
+                <span class="game-name">Dark Souls II</span>
+                <div class="game-stats">
+                    <span class="rating">9/10</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+            <div class="game-item">
+                <span class="game-name">Dark Souls III</span>
+                <div class="game-stats">
+                    <span class="rating">9/10</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+            <div class="game-item">
+                <span class="game-name">Helldivers 2</span>
+                <div class="game-stats">
+                    <span class="rating">-/-</span>
+                    <span class="status-tag">finished</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
